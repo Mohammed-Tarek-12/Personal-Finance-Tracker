@@ -1,0 +1,7 @@
+package com.fintrack.budget.model;
+
+public enum BudgetCategory {
+    FOOD, TRANSPORT, HOUSING, UTILITIES, HEALTHCARE,
+    ENTERTAINMENT, EDUCATION, SHOPPING, TRAVEL, SAVINGS,
+    INSURANCE, TAXES, OTHER
+}
